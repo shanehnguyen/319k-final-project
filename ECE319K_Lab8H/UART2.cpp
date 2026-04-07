@@ -70,7 +70,7 @@ void UART2_Init(void){
 // Output: Return 0 if the FIFO2 is empty
 //         Return nonzero data from the FIFO1 if available
 char UART2_InChar(void){char out;
-  if (!FIFO.Get(&out)) return 0;
+  while (!FIFO.Get(&out)){};
   return out;
 }
 
