@@ -1,65 +1,53 @@
 // FIFO2.cpp
-// Runs on any microcontroller
-// Provide functions that initialize a FIFO, put data in, get data out,
-// and return the current size.  The file includes a transmit FIFO
-// using index implementation and a receive FIFO using pointer
-// implementation.  Other index or pointer implementation FIFOs can be
-// created using the macros supplied at the end of the file.
-// Created: 1/16/2020 
-// Student names: change this to your names or look very silly
-// Last modification date: change this to the last modification date or look very silly
-
-
-//#include <stdint.h>
+// Runs on MSPM0G3507
+// C++ class implementing a statically allocated FIFO queue
+// Uses decrementing index implementation (different from textbook)
+// Student names: Satvik Chawla, Shane Nguyen
+// Last modification date: 4/7/2026
 
 #include "../inc/FIFO2.h"
 #include "../inc/ST7735.h"
 
-
-
-// A class named Queue that defines a FIFO
+// Constructor: initialize queue to empty
 Queue::Queue(){
   PutI = 0;
   GetI = 0;
 }
 
-// To check whether Queue is empty or not
+// Returns true if the queue has no elements
 bool Queue::IsEmpty(void){
   return (PutI == GetI);
 }
 
-  // To check whether Queue is full or not
+// Returns true if the queue is at capacity (FIFOSIZE-1 elements)
 bool Queue::IsFull(void){
-  int next = (PutI - 1 + FIFOSIZE) % FIFOSIZE;
-  return (next == GetI);
+  // Check if the next Put position would collide with GetI
+  return ((PutI - 1 + FIFOSIZE) % FIFOSIZE) == GetI;
 }
 
-  // Inserts an element in queue at rear end
+// Put one element into the queue
+// Returns false if the queue is full, true on success
 bool Queue::Put(char x){
-  if (IsFull()) return false;
+  if(IsFull()) return false;
   Buf[PutI] = x;
   PutI = (PutI - 1 + FIFOSIZE) % FIFOSIZE;
   return true;
 }
 
-  // Removes an element in Queue from front end.
+// Get one element from the queue (oldest first)
+// Returns false if the queue is empty, true on success
 bool Queue::Get(char *pt){
-  if (IsEmpty()) return false;
+  if(IsEmpty()) return false;
   *pt = Buf[GetI];
   GetI = (GetI - 1 + FIFOSIZE) % FIFOSIZE;
   return true;
 }
 
-  /* 
-     Printing the elements in queue from front to rear. 
-     This function is only to test the code. 
-     This is not a standard function for Queue implementation. 
-  */
+// Print all elements in the queue from oldest to newest
+// Used for testing with main1R
 void Queue::Print(void){
-  // Finding number of elements in queue  
-  // output to ST7735R
   int i = GetI;
-  while (i != PutI) {
+  while(i != PutI){
     ST7735_OutChar(Buf[i]);
     i = (i - 1 + FIFOSIZE) % FIFOSIZE;
   }
