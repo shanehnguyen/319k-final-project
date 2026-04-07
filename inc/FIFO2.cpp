@@ -42,11 +42,11 @@ bool Queue::Put(char x){
   return true;
 }
 
-  // Removes an element in Queue from front end. 
+  // Removes an element in Queue from front end.
 bool Queue::Get(char *pt){
   if (IsEmpty()) return false;
-  GetI = (GetI - 1 + FIFOSIZE) % FIFOSIZE;
   *pt = Buf[GetI];
+  GetI = (GetI - 1 + FIFOSIZE) % FIFOSIZE;
   return true;
 }
 
@@ -60,8 +60,8 @@ void Queue::Print(void){
   // output to ST7735R
   int i = GetI;
   while (i != PutI) {
-    i = (i - 1 + FIFOSIZE) % FIFOSIZE;
     ST7735_OutChar(Buf[i]);
+    i = (i - 1 + FIFOSIZE) % FIFOSIZE;
   }
   ST7735_OutChar('\n');
 }
