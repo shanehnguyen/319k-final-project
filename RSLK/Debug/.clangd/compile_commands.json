@@ -1,0 +1,62 @@
+[
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/ADC.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/Bump.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/Clock.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/I2C.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/InputCapture.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/LaunchPad.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/Motor.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/PWM1.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/RSLKmain.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/SSD1306.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/inc/Timer.c"
+   },
+   {
+      "directory" : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug",
+      "command"   : "clang++ -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_09_00_01/source\" -D__MSPM0G3507__ -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c++/v1\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/lib/clang/18/include\" -isystem\"C:/ti/ccs2031/ccs/tools/compiler/ti-cgt-armllvm_4.0.4.LTS/include/c\" -I\"C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/Debug/syscfg\" -xc",
+      "file"      : "C:/Users/shane/Downloads/MSPM0_ValvanoWare/RSLK/ticlang/startup_mspm0g3507_ticlang.c"
+   }
+]
